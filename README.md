@@ -5,7 +5,9 @@ A big-headed stick-figure narrator on a clean white page, flat doodle props that
 googly-eyed banks and institutions, and **real source documents** with an animated highlighter and red
 hand-drawn arrows, so every claim in the video is backed by a receipt on screen.
 
-[Watch the 15-second demo](examples/stickman-demo-15s-1080p.mp4)
+![Stickman finance explainer made with Claude Code: stick-figure narrator, chalkboard, doodle props, highlighted source document, googly-eyed bank](assets/demo.gif)
+
+[Watch the 15-second demo in full quality (MP4)](examples/stickman-demo-15s-1080p.mp4)
 
 ## What the style is (measured, not guessed)
 
