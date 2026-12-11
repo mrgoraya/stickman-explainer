@@ -1,0 +1,16 @@
+{
+  "name": "think-with-mr-stickman",
+  "owner": {
+    "name": "Think with MR",
+    "url": "https://www.youtube.com/@ThinkwithMRG"
+  },
+  "description": "Free Claude Code plugins from the Think with MR YouTube channel.",
+  "plugins": [
+    {
+      "name": "stickman-explainer",
+      "source": "./",
+      "description": "Stickman finance-explainer kit for Remotion: stick-figure narrator, doodle props, real documents with highlighter, word-synced timing.",
+      "category": "productivity"
+    }
+  ]
+}

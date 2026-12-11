@@ -1,0 +1,7 @@
+.env
+*.env
+__pycache__/
+.DS_Store
+
+# old v1 demo (has an overlap), kept locally only
+examples/vox-test-15s-1080p.mp4
